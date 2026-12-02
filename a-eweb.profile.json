@@ -1,0 +1,37 @@
+{
+  "site": "latribubali",
+  "originalUrl": "https://latribubali.id/",
+  "originalDomain": "latribubali.id",
+  "siteType": "multi-page",
+  "industry": "yoga-movement-wellness",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Gilda Display (closest confirmed live-site display face to raster logo)",
+    "allowed": ["Gilda Display"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#713D21", "#F0BDA1"],
+    "maxBrandColours": 2
+  },
+  "header": { "behaviour": "non-sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 80,
+    "maxFooterVh": 0.25,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": true,
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "subtle", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#13 Contemporary Editorial",
+    "supporting": ["#12 Organic Modernism"],
+    "layout": ["#63 Split-Screen", "#62 Asymmetric Grid", "#64 Full-Bleed Image"],
+    "interaction": ["#71 Micro-interaction-Driven", "#72 Scroll-Triggered Animation"]
+  },
+  "notes": ["Inter-section gaps are 0; adjacent section padding is compact. No visible media controls or slide counters."]
+}

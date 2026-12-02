@@ -1,0 +1,154 @@
+{
+  "yoga-class": {
+    "alt": "yoga class",
+    "width": 1600,
+    "height": 1145,
+    "variants": [
+      {
+        "src": "/images/yoga-class-800.webp",
+        "width": 800,
+        "height": 572,
+        "bytes": 88292
+      },
+      {
+        "src": "/images/yoga-class-1600.webp",
+        "width": 1600,
+        "height": 1145,
+        "bytes": 282086
+      }
+    ]
+  },
+  "movement": {
+    "alt": "movement",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "src": "/images/movement-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 181992
+      },
+      {
+        "src": "/images/movement-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 348114
+      }
+    ]
+  },
+  "dance": {
+    "alt": "dance",
+    "width": 1385,
+    "height": 923,
+    "variants": [
+      {
+        "src": "/images/dance-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 22162
+      },
+      {
+        "src": "/images/dance-1385.webp",
+        "width": 1385,
+        "height": 923,
+        "bytes": 50118
+      }
+    ]
+  },
+  "community": {
+    "alt": "community",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "src": "/images/community-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 188570
+      },
+      {
+        "src": "/images/community-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 376278
+      }
+    ]
+  },
+  "workshop": {
+    "alt": "workshop",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "src": "/images/workshop-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 30962
+      },
+      {
+        "src": "/images/workshop-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 67786
+      }
+    ]
+  },
+  "ceremony": {
+    "alt": "ceremony",
+    "width": 1200,
+    "height": 1799,
+    "variants": [
+      {
+        "src": "/images/ceremony-800.webp",
+        "width": 800,
+        "height": 1199,
+        "bytes": 29948
+      },
+      {
+        "src": "/images/ceremony-1200.webp",
+        "width": 1200,
+        "height": 1799,
+        "bytes": 56974
+      }
+    ]
+  },
+  "training-flow": {
+    "alt": "training flow",
+    "width": 1200,
+    "height": 1799,
+    "variants": [
+      {
+        "src": "/images/training-flow-800.webp",
+        "width": 800,
+        "height": 1199,
+        "bytes": 38458
+      },
+      {
+        "src": "/images/training-flow-1200.webp",
+        "width": 1200,
+        "height": 1799,
+        "bytes": 65688
+      }
+    ]
+  },
+  "contact": {
+    "alt": "contact",
+    "width": 1200,
+    "height": 1799,
+    "variants": [
+      {
+        "src": "/images/contact-800.webp",
+        "width": 800,
+        "height": 1199,
+        "bytes": 29568
+      },
+      {
+        "src": "/images/contact-1200.webp",
+        "width": 1200,
+        "height": 1799,
+        "bytes": 55096
+      }
+    ]
+  }
+}

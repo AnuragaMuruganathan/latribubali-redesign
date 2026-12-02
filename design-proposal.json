@@ -1,0 +1,18 @@
+{
+  "site": "latribubali",
+  "industry": "yoga-movement-wellness",
+  "style": {
+    "primary": "#13 Contemporary Editorial",
+    "supporting": ["#12 Organic Modernism"],
+    "layout": ["#63 Split-Screen", "#62 Asymmetric Grid", "#64 Full-Bleed Image"],
+    "interaction": ["#71 Micro-interaction-Driven", "#72 Scroll-Triggered Animation"]
+  },
+  "fonts": ["Gilda Display"],
+  "palette": ["#F6F5F1", "#F0BDA1", "#713D21", "#302F2C"],
+  "hero": "split editorial text left and original floral artwork in a tall sun arch right; no video weight",
+  "sections": ["split hero", "movement magazine grid", "dark weekly timetable", "workshop photo ledger", "package price ledger", "manifesto collage", "contact split", "single-line footer"],
+  "motifs": ["original floral arch", "sun and moon duality from the real class content"],
+  "components": ["ResponsivePicture", "DaySchedule", "PackageLedger", "MobileMenu"],
+  "header": "non-sticky cream, original logo left, six links and internal book CTA",
+  "footer": "single compact band in deep brand brown with legal links"
+}
